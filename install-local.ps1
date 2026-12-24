@@ -1,6 +1,6 @@
 param([Parameter(Mandatory=$true)][string]$SourceMods,[Parameter(Mandatory=$true)][string]$Destination)
 $ErrorActionPreference='Stop'
-$repo=Split-Path -Parent $PSScriptRoot
+$repo=$PSScriptRoot
 $manifest=Get-Content (Join-Path $repo 'manifest.json') -Raw | ConvertFrom-Json
 New-Item -ItemType Directory -Force -Path (Join-Path $Destination 'mods') | Out-Null
 foreach($entry in $manifest){
