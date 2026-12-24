@@ -1,0 +1,43 @@
+[
+  {
+    "file": "Sound-Physics-Remastered-1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6mKaWW6b/sound-physics-remastered-fabric-1.21.4-1.5.1.jar",
+    "sha256": "2084C5A314716174B15FBDED562C915E0A093659599D71FF56611229E965E5DF"
+  },
+  {
+    "file": "ItemPhysicLite-1.6.7-fabric-1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/yvJhGAuT/ItemPhysicLite_FABRIC_v1.6.7_mc1.21.4.jar",
+    "sha256": "7FDAAAB42486E64E95D8D2D451F3E0CB8A1107E0D672005399F106FC69A3BF30"
+  },
+  {
+    "file": "comforts-fabric-10.0.1+1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/WWIZYfxv/comforts-fabric-10.0.1%2B1.21.4.jar",
+    "sha256": "D240F9EA0825B7C913F3A16C6BF24C313E23FAEE8E25099AE96A4843D843F83E"
+  },
+  {
+    "file": "mcw-furniture-3.4.1-fabric-1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/Z8ugdwm4/mcw-furniture-3.4.1-mc1.21.4fabric.jar",
+    "sha256": "AB824E83D8BB232ED4425C12B9416455A6BD0FCCD4971AE0DDD1ED932127B022"
+  },
+  {
+    "file": "skin-layers-1.12.0-fabric-1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/I56QFkvs/skinlayers3d-fabric-1.12.0-mc1.21.4.jar",
+    "sha256": "EE8FE3A417EEF61D13544E0204BB32BC829525A19C8A322ECC2D8AE5CF226BF6"
+  },
+  {
+    "file": "animal-feeding-trough-1.1.4+1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/bRFWnJ87/versions/tfDWilqJ/animal_feeding_trough-1.1.4%2B1.21.4.jar",
+    "sha256": "BBE32ED5D2F015546ABCEC026BE832682C431547E33BA97DAA28799707EEE143"
+  },
+  {
+    "file": "wavey-capes-1.11.4-fabric-1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/TpsXjbui/waveycapes-fabric-1.11.4-mc1.21.4.jar",
+    "sha256": "1DA220B86F8F2985D6315E38BE8EC83930F8110463B5156CE634973E86DEE8EB"
+  },
+  {
+    "file": "dreams-menu-1.3.6+1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/cSCH7XSD/versions/ewKskZrP/dreamsmenu-fabric-1.3.6%2B1.21.4.jar",
+    "sha256": "3083B2D0A5D2836A5AF5E2A5278EF6BA8C58A0BF7CA567F8AD547605EF25D3C7"
+  }
+]
+
