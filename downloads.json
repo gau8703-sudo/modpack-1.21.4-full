@@ -298,5 +298,12 @@
     "file": "YungsBetterDungeons-1.21.4-Fabric-5.4.0.jar",
     "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/JJRT74Yl/YungsBetterDungeons-1.21.4-Fabric-5.4.0.jar",
     "sha256": "7A8183712E5456B8D2B2B6AED26D18B9FFC847970413CE13473EEB90F5E2A579"
+  },
+  {
+    "file": "Zoomify-2.14.2+1.21.3.jar",
+    "version": "2.14.2+1.21.3",
+    "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/RKRjd2h1/Zoomify-2.14.2%2B1.21.3.jar",
+    "sha256": "F6767F5F6B42576FD4C184439E40230410616FE3519FE3896F9D6A70F8A0B5B2",
+    "source": "https://modrinth.com/mod/zoomify/version/2.14.2%2B1.21.3"
   }
 ]
