@@ -425,6 +425,13 @@
     "name": "YUNG's Better Dungeons",
     "version": "1.21.4-Fabric-5.4.0",
     "sha256": "7A8183712E5456B8D2B2B6AED26D18B9FFC847970413CE13473EEB90F5E2A579"
+  },
+  {
+    "file": "Zoomify-2.14.2+1.21.3.jar",
+    "id": "zoomify",
+    "name": "Zoomify (Zoom)",
+    "version": "2.14.2+1.21.3",
+    "sha256": "F6767F5F6B42576FD4C184439E40230410616FE3519FE3896F9D6A70F8A0B5B2"
   }
 ]
 
