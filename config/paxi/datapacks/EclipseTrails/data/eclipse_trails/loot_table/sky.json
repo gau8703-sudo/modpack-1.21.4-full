@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rabbit_foot",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"text\": \"Перо высоты\", \"italic\": false}",
+                "minecraft:custom_data": {
+                  "trail": "sky"
+                },
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:lore": [
+                  "{\"text\": \"Вторая рука: Плавное падение\", \"italic\": false}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

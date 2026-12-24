@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:seagrass"
+    },
+    "title": {
+      "text": "Подводный сад"
+    },
+    "description": {
+      "text": "Подберите морскую траву ножницами. Награда: Раковина прилива — Дыхание под водой."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:seagrass"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40,
+    "loot": [
+      "eclipse_trails:sea"
+    ]
+  },
+  "parent": "eclipse_trails:root"
+}

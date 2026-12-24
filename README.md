@@ -1,23 +1,19 @@
 # Aether Rift — Modpack
 
-Fabric 1.21.4, Java 21. Полный комплект содержит 61 проверенный JAR, включая Aether Rift 2.0.43 Survival Edition.
+Minecraft 1.21.4 · Fabric · Java 21. Комплект содержит 61 JAR, включая Aether Rift 2.0.43.
 
-## Установка
+## Установка на Windows
 
-1. Скачайте репозиторий целиком в отдельную папку.
-2. Перенесите `mods`, `resourcepacks`, `shaderpacks` и `config` в отдельную игровую директорию Legacy.
-3. Не смешивайте комплект со старыми версиями Aether Rift и не копируйте сохранения.
-
-`manifest.json` находится в корне репозитория и содержит точные имена, версии и SHA-256 всех 61 JAR. `МОДЫ.txt` содержит официальные источники.
-
-Для установки из папки с JAR используйте `install-local.ps1`:
+1. [Скачайте архив сборки](https://github.com/gau8703-sudo/modpack-1.21.4-full/archive/refs/heads/main.zip) и распакуйте его.
+2. Откройте PowerShell в распакованной папке и выполните:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\install-local.ps1 -SourceMods "D:\путь\к\mods" -Destination "D:\AetherRiftProfile"
+powershell -ExecutionPolicy Bypass -File .\tools\install.ps1 -Destination "$env:USERPROFILE\AetherRift-1.21.4"
 ```
 
-Скрипт создаёт пустой профиль, копирует только JAR из манифеста и проверяет SHA-256 каждого файла. Проверка в чистой временной папке успешно установила **61/61** JAR.
+3. В лаунчере создайте отдельный профиль Minecraft 1.21.4 с Fabric Loader 0.19.5 или новее и укажите игровую папку `AetherRift-1.21.4` в своём профиле Windows. Используйте Java 21. Основную игровую папку не выбирайте.
 
-Aether Rift 2.0.43 уже включён в локальный комплект. Если вы собираете профиль вручную, получите файл `Aether-Rift-2.0.43 (Survival Edition).jar` из разрешённой копии и проверьте SHA-256 из `manifest.json`.
+Установщик скачивает точные версии 60 сторонних модов и трёх дополнительных пакетов с Modrinth, сверяет SHA-256 и добавляет Aether Rift из этого архива. Настройки берутся из `config`. Нужен доступ к интернету. Для повторной установки выберите новую пустую папку.
 
-Требования: Minecraft 1.21.4, Fabric Loader, Java 21. Основную игровую директорию и сохранения не изменяйте.
+`manifest.json` содержит имена и SHA-256 всех 61 JAR. `downloads.json` и `assets.json` содержат официальные ссылки и SHA-256. Сохранения, аккаунты и токены в комплект не входят.
+

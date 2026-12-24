@@ -1,0 +1,9 @@
+{
+	"favorites": [
+		"{data:{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:brass_gear\"}},type:\"roughlyenoughitems:entry_stack\"}",
+		"{data:{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:steam_core\"}},type:\"roughlyenoughitems:entry_stack\"}",
+		"{CategoryID:\"aether_rift:engineering_workbench\",Data:{inputs:[[{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:brass_gear\"}}],[{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:brass_gear\"}}],[{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:steam_core\"}}],[{type:\"minecraft:item\",value:{count:1,id:\"minecraft:gold_ingot\"}}],[{type:\"minecraft:item\",value:{count:1,id:\"minecraft:chain\"}}],[{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:clockwork_heart\"}}]],location:\"aether_rift:clockwork_gyro_amulet\",outputs:[[{type:\"minecraft:item\",value:{count:1,id:\"aether_rift:clockwork_gyro_amulet\"}}]],station:\"engineering_workbench\",time:200,type:\"aether_rift:machine\"},UUID:\"f10de9dd-5d5c-445e-952a-e480d765764a\",type:\"roughlyenoughitems:display\"}"
+	],
+	"hiddenFavorites": [],
+	"displays": []
+}

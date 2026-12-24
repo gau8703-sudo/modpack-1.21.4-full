@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "navigation": true,
+  "navigationTrail": true,
+  "actionMessages": true,
+  "locationBanners": true,
+  "locationSounds": true,
+  "bookMotion": true,
+  "abilityHud": true,
+  "leftPanel": true,
+  "leftVitals": true,
+  "leftAmulet": true,
+  "leftShards": true,
+  "leftX": 0,
+  "leftY": 0,
+  "rightPanel": true,
+  "rightQuests": true,
+  "rightEvent": true,
+  "rightCompass": true,
+  "rightX": 0,
+  "rightY": 0,
+  "backgroundAlpha": 150
+}

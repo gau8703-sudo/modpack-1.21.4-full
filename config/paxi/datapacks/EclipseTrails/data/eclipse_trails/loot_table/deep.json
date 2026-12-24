@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:amethyst_shard",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"text\": \"Осколок глубин\", \"italic\": false}",
+                "minecraft:custom_data": {
+                  "trail": "deep"
+                },
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:lore": [
+                  "{\"text\": \"Вторая рука: Спешка I\", \"italic\": false}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

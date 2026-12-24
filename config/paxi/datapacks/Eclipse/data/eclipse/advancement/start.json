@@ -1,0 +1,16 @@
+{
+ "criteria": {
+  "start": {
+   "trigger": "minecraft:tick"
+  }
+ },
+ "rewards": {
+  "loot": [
+   "eclipse:atlas"
+  ],
+  "recipes": [
+   "eclipse:atlas",
+   "eclipse:dawn"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+    "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+    "sha256": "3A36E09638AA72F3B6E36FCFBCB4F9A3BA31A03B09E777466034BF75827C157E"
+  },
+  {
+    "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+    "sha256": "F40440916515CE17CE51F86A974B3FCBF40B29A776138AB2D31D3A2A6CC5A928"
+  },
+  {
+    "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+    "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+    "sha256": "C5C864C7865E5161E6DCD806F18B430FE94BE5C9611A3F96644EB475F1454206"
+  }
+]

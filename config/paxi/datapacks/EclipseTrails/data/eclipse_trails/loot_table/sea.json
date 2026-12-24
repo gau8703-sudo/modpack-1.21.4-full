@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nautilus_shell",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"text\": \"Раковина прилива\", \"italic\": false}",
+                "minecraft:custom_data": {
+                  "trail": "sea"
+                },
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:lore": [
+                  "{\"text\": \"Вторая рука: Дыхание под водой\", \"italic\": false}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
