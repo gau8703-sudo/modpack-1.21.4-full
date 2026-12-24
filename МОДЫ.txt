@@ -60,3 +60,6 @@ YetAnotherConfigLib | yet_another_config_lib_v3 | 3.8.2+1.21.4-fabric | yet_anot
 YUNG's API | yungsapi | 1.21.4-Fabric-5.4.0 | YungsApi-1.21.4-Fabric-5.4.0.jar | SHA256 5A972BD7759F3E9B606B8578CB24AA54F700FDF00EFDEEBB6B31D5494B4539E2
 YUNG's Better Dungeons | betterdungeons | 1.21.4-Fabric-5.4.0 | YungsBetterDungeons-1.21.4-Fabric-5.4.0.jar | SHA256 7A8183712E5456B8D2B2B6AED26D18B9FFC847970413CE13473EEB90F5E2A579
 
+Zoomify (Zoom) 2.14.2+1.21.3 — https://modrinth.com/mod/zoomify/version/2.14.2%2B1.21.3 — SHA-256 F6767F5F6B42576FD4C184439E40230410616FE3519FE3896F9D6A70F8A0B5B2
+
+
