@@ -61,3 +61,5 @@ yet_another_config_lib_v3-3.8.2+1.21.4-fabric (1).jar — license metadata: LGPL
 YungsApi-1.21.4-Fabric-5.4.0.jar — license metadata: LGPLv3
 YungsBetterDungeons-1.21.4-Fabric-5.4.0.jar — license metadata: LGPLv3
 
+
+Zoomify-2.14.2+1.21.3.jar — license metadata: LGPL-3.0-only (https://github.com/isXander/Zoomify)
